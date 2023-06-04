@@ -19,3 +19,5 @@ partData.resourceContainers[0].capacityUnits *= 5;
 partData.resourceContainers[0].initialUnits *= 5;
 ```
 Dont forget the Semicolon's on the ends `;`
+
+Save the file in a folder inside of the plugins folder. `filename`.`konfig`
