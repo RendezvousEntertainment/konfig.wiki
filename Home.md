@@ -21,7 +21,7 @@ The Patch headers are used to define the target and types used by the patch
 [Modules and Data types](https://schlosrat.github.io/api/KSP.Modules.html)
 
 
-**Examples:**
+**Examples:**<br>
 [Extra fuel for booster part](https://github.com/Bit-Studios/konfig/wiki/Example-Patch-(Engine)-Booster-Add-more-Fuel)
 
 This wiki is being worked on Please give me time lol.
