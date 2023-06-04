@@ -2,7 +2,7 @@
 This mod is licensed under MIT
 
 
-Patch headers:
+**Patch headers:**
 ```cs
 [Target()]
 [Module()]
@@ -10,7 +10,7 @@ Patch headers:
 ```
 The Patch headers are used to define the target and types used by the patch
 
-Arguments:
+**Arguments:**
 | Argument | Type |
 |---|---|
 | Module | Null |
@@ -20,5 +20,8 @@ Arguments:
 
 [Modules and Data types](https://schlosrat.github.io/api/KSP.Modules.html)
 
+
+**Examples:**
+[Extra fuel for booster part](https://github.com/Bit-Studios/konfig/wiki/Example-Patch-(Engine)-Booster-Add-more-Fuel)
 
 This wiki is being worked on Please give me time lol.
