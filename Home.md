@@ -1,6 +1,7 @@
 ## Welcome to the konfig wiki!
 This mod is licensed under MIT
 
+Konfig files end with the extension `.konfig`
 
 **Patch headers:**
 ```cs
