@@ -1,5 +1,5 @@
 This patch is an example on how to add more fuel to a booster part. Specifically `booster_1v_solid_hammer`
-
+[Download](https://raw.githubusercontent.com/Bit-Studios/konfig/Examples/BoosterExtraFuel.konfig)
 ```csharp
 [Target(booster_1v_solid_hammer)]
 [Module(Module_Engine)]
