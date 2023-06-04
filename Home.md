@@ -20,7 +20,5 @@ Arguments:
 
 [Modules and Data types](https://schlosrat.github.io/api/KSP.Modules.html)
 
-Patch types:
-
 
 This wiki is being worked on Please give me time lol.
